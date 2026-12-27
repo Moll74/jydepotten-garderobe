@@ -1,0 +1,33 @@
+{
+  "name": "Jydepotten – Min garderobe",
+  "short_name": "Jydepotten",
+  "description": "Din personlige garderobe, dagens outfit og kundeklub fra Jydepotten i Herning.",
+  "lang": "da",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FBF6F4",
+  "theme_color": "#FBF6F4",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
