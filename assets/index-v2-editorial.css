@@ -110,3 +110,13 @@
 .acc-dot.active{width:20px;background:#1b1714}
 @media(min-width:860px){.rack-slot{flex-basis:216px;max-width:216px}.rack-track{padding-inline:calc(50% - 108px)}.acc-card{flex-basis:256px}}
 @media(max-width:520px){.rack-stage{margin-inline:0}.rack-rail{left:12px;right:12px}}
+
+.add-own-cta{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;margin:14px 0 12px;padding:0 18px;border:0;border-radius:999px;background:#14110f;color:#fff;font-size:1rem;font-weight:700;letter-spacing:.01em;box-shadow:0 6px 18px rgba(20,17,15,.18)}
+.add-own-cta:active{transform:scale(.99)}
+button.rack-add-pill{font-family:inherit;line-height:1.2}
+.add-own-sheet h2{margin:0 0 6px}
+.add-own-choices{display:flex;flex-direction:column;gap:10px;margin-top:14px}
+.add-own-choices .primary-btn,.add-own-choices .ghost-btn{width:100%;min-height:50px;font-size:.98rem;display:flex;align-items:center;justify-content:center;border-radius:999px}
+.add-own-cancel{display:block;margin:14px auto 0}
+.add-own-choices .ghost-btn{border:1.5px solid #14110f;background:#fff;color:#14110f;font-weight:600}
+.upload-row .primary-btn,.upload-row .ghost-btn{white-space:nowrap}
