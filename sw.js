@@ -1,4 +1,4 @@
-const CACHE = "jp-garderobe-pwa-v1";
+const CACHE = "jp-garderobe-pwa-v2";
 const PREFIX = "jp-garderobe-pwa-";
 const SCOPE = new URL(self.registration.scope);
 const local = (path) => new URL(path, SCOPE).href;
@@ -9,8 +9,8 @@ const CORE = [
   "./pwa-install.js",
   "./favicon.svg",
   "./catalog.json",
-  "./assets/index-Bp5ixm3V.js",
-  "./assets/index-GJ9MdONN.css",
+  "./assets/index-v2-editorial.js",
+  "./assets/index-v2-editorial.css",
   "./icons/apple-touch-icon.png",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
@@ -100,7 +100,7 @@ self.addEventListener("fetch", (event) => {
     event.respondWith(networkFirst(event, request));
     return;
   }
-  if (/^(icons|cutouts|assets|demo)\//.test(relative) ||
+  if (/^(icons|cutouts|assets|demo|models)\//.test(relative) ||
       relative === "favicon.svg") {
     event.respondWith(cacheFirst(event));
   }
