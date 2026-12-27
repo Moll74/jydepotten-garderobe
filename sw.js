@@ -1,4 +1,4 @@
-const CACHE = "jp-garderobe-pwa-v5";
+const CACHE = "jp-garderobe-pwa-v6";
 const PREFIX = "jp-garderobe-pwa-";
 const SCOPE = new URL(self.registration.scope);
 const local = (path) => new URL(path, SCOPE).href;
@@ -9,8 +9,8 @@ const CORE = [
   "./pwa-install.js",
   "./favicon.svg",
   "./catalog.json",
-  "./assets/index-v2-editorial.js?v=5",
-  "./assets/index-v2-editorial.css?v=5",
+  "./assets/index-v2-editorial.js?v=6",
+  "./assets/index-v2-editorial.css?v=6",
   "./icons/apple-touch-icon.png",
   "./icons/icon-192.png",
   "./icons/icon-512.png",

@@ -123,3 +123,11 @@ button.rack-add-pill{font-family:inherit;line-height:1.2}
 
 label.add-own-cta{position:relative;overflow:hidden;cursor:pointer;box-sizing:border-box}
 label.add-own-cta input[type=file],label.rack-add-pill input[type=file]{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px}
+/* v6: garment hangs ON the hanger — collar/shoulders cover the hanger arms, only hook + neck rise to the rail */
+.rack-hanger{z-index:1}
+.rack-cutout{z-index:2}
+.rack-hang .rack-cutout,.rack-hang.dress .rack-cutout{top:10px}
+.rack-hang.clip .rack-cutout{top:14px}
+/* v6: never let the page zoom or pan sideways on iPhone */
+html,body{overflow-x:hidden;max-width:100vw}
+input,select,textarea{font-size:16px}
